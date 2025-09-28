@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+venv/
+*.sqlite3
+instance/
+# Node (if you add a frontend later)
+node_modules/
+dist/
+build/
+# OS
+.DS_Store
+Thumbs.db
